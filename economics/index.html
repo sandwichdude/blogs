@@ -4,51 +4,75 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Economics · Harsh Lalwani</title>
-<meta name="description" content="Essays and interactive research notes by Harsh Lalwani on share buybacks, employee equity, AI spending and interest rates.">
+<meta name="description" content="Essays and research notes by Harsh Lalwani on buybacks, equity compensation, AI investment and interest rates.">
 <link rel="canonical" href="https://sandwichdude.github.io/blogs/economics/">
 <style>
 *{box-sizing:border-box}
-body{margin:auto;max-width:790px;padding:0 25px 4em;background:#fcfbf6;color:#142e38;font:19px/1.52 Georgia,serif}
-header,small,footer{font:700 12px/1.5 Arial,sans-serif;color:#00766a;text-transform:uppercase;letter-spacing:.13em}
-header{padding:28px 0 14px;border-bottom:2px solid}
-h1,h2{font-weight:500;line-height:1.05;letter-spacing:-.043em;text-wrap:balance}
-h1{font-size:clamp(54px,9vw,82px);margin:.38em 0}
-.hero{display:block;width:100%;border-radius:4px;background:#142e38}
-article{border-bottom:1px solid #c8d7d3}
-a{display:block;text-decoration:none;color:inherit;padding:1.4em 0}
-a:hover h2,a:focus-visible h2{color:#00766a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
-h2{font-size:clamp(31px,5vw,43px);margin:.28em 0}
-h2 span{color:#00766a;font-size:.75em}
-p{margin:0;color:#435962;max-width:64ch}
-article+article small{color:#a24125}
-footer{padding-top:22px;color:#49616a}
-@media(max-width:520px){body{padding:0 19px 2em;font-size:17px}header,small,footer{font-size:11px}}
+body{margin:0}
+@media screen {
+  html{--ink:#20212a;--teal:#2647a0;--rust:#994423;--dim:#545762;--rule:#dcdce0;--mist:#f5f6f8;--mono:Consolas,"Liberation Mono",monospace}
+  body{background:#fdfcf9;color:var(--ink);font:19px/1.66 Georgia,"Times New Roman",serif}
+  main{max-width:750px;padding:0 27px;margin:auto}
+  ::selection{background:#dfe6ff;color:#151831}
+  a{color:var(--teal);text-underline-offset:.18em;text-decoration-thickness:1px}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+  nav,.meta{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
+  nav{padding:40px 0 17px;border-bottom:1px solid var(--rule);font:14px/1.5 Arial,sans-serif;letter-spacing:0;text-transform:none;color:var(--dim)}
+  nav a{text-decoration:none}
+  nav .name{color:var(--ink);font-weight:600;letter-spacing:-.015em;font-size:16px}
+  .meta,.tag{font:13px/1.55 var(--mono);text-transform:none;letter-spacing:0;color:var(--dim);font-variant-numeric:tabular-nums}
+  .meta span,.routes .tag{color:var(--teal)}
+  h1,h2,h3{font-weight:400;text-wrap:balance;letter-spacing:-.036em;line-height:1.12}
+  h1{font-size:clamp(39px,6.2vw,58px);margin:.28em 0 .42em}
+  h2{font-size:clamp(29px,4vw,38px);margin:.45em 0}
+  h3{font-size:25px}
+  header{margin-top:3em}
+  header p{font:21px/1.5 Georgia,serif;color:#40414b;margin:0 0 1.25em}
+}
+.index h1{font-size:clamp(48px,7vw,70px);font-style:italic;margin:0 0 .26em;letter-spacing:-.046em}
+.index header{margin:clamp(46px,7vw,72px) 0 2.5em}
+.index header p{max-width:31em;margin:0;text-wrap:pretty}
+article{border-top:1px solid var(--rule);padding:1.55em 0 1.8em}
+article h2{font-size:clamp(28px,4vw,35px);margin:.45em 0 .3em;line-height:1.22}
+article a{display:block;color:inherit;text-decoration:none}
+article a:hover{text-decoration:none}
+article a:is(:focus-visible,:hover) h2{color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.17em}
+article p{margin:0;line-height:1.52;max-width:35em;color:#494c55;text-wrap:pretty}
+article:last-child{margin-bottom:3em}
+@media screen and (max-width:600px){
+  main{padding:0 21px}
+  body{font-size:17px}
+  nav{padding:22px 0 13px}
+  .meta{font-size:12px}
+  .index header{margin:36px 0 32px}
+  .index header p{font-size:19px}
+  article{padding:1.25em 0 1.55em}
+}
+@media print{body{font:12pt Georgia,serif}a{color:inherit;text-decoration:none}.meta{display:flex;gap:2em}}
 </style>
 </head>
 <body>
-<header>Harsh Lalwani</header>
-<main>
+<main class="index">
+<nav aria-label="Author"><span class="name">Harsh Lalwani</span><a href="https://github.com/sandwichdude/blogs">GitHub ↗</a></nav>
+<header>
 <h1>Economics</h1>
-<svg class="hero" viewBox="0 0 720 175" role="img" aria-label="A branching circuit connects a dollar to a share certificate and a data centre"><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#426169"/></pattern></defs><rect width="720" height="175" fill="#142e38"/><rect width="720" height="175" fill="url(#dots)"/>
-<g transform="translate(360 87) scale(1 1)" fill="none" stroke="#f3a17c" stroke-width="2"><path d="M38 -11 H103 l23 -23H177"/><circle cx="177" cy="-34" r="4" fill="currentColor"/><path d="M38 0 H103 l0 0H177"/><circle cx="177" cy="0" r="4" fill="currentColor"/><path d="M38 11 H103 l23 23H177"/><circle cx="177" cy="34" r="4" fill="currentColor"/></g><g transform="translate(360 87) scale(-1 1)" fill="none" stroke="#7ed8ba" stroke-width="2"><path d="M38 -11 H103 l23 -23H177"/><circle cx="177" cy="-34" r="4" fill="currentColor"/><path d="M38 0 H103 l0 0H177"/><circle cx="177" cy="0" r="4" fill="currentColor"/><path d="M38 11 H103 l23 23H177"/><circle cx="177" cy="34" r="4" fill="currentColor"/></g>
-<g transform="translate(360 87)"><circle r="43" fill="#fbf5e2"/><circle r="36" stroke="#142e38" fill="none"/><text text-anchor="middle" y="17" font-size="52" fill="#142e38">$</text></g>
-<g stroke="#80d9be" stroke-width="2" fill="#142e38"><rect x="43" y="31" width="101" height="72"/><rect x="50" y="38" width="101" height="72"/><rect x="57" y="45" width="101" height="72"/><rect x="63" y="51" width="89" height="60"/><path d="M74 65h65 M74 75h50 M74 96h28"/><circle cx="132" cy="93" r="10" fill="#80d9be"/></g>
-<g stroke="#f3a17c" fill="#142e38" stroke-width="2"><rect x="562" y="32" width="36" height="85"/><path d="M568 44h13 m4 0h6"/><path d="M568 59h13 m4 0h6"/><path d="M568 74h13 m4 0h6"/><path d="M568 89h13 m4 0h6"/><path d="M568 104h13 m4 0h6"/><rect x="602" y="32" width="36" height="85"/><path d="M608 44h13 m4 0h6"/><path d="M608 59h13 m4 0h6"/><path d="M608 74h13 m4 0h6"/><path d="M608 89h13 m4 0h6"/><path d="M608 104h13 m4 0h6"/><rect x="642" y="32" width="36" height="85"/><path d="M648 44h13 m4 0h6"/><path d="M648 59h13 m4 0h6"/><path d="M648 74h13 m4 0h6"/><path d="M648 89h13 m4 0h6"/><path d="M648 104h13 m4 0h6"/></g><g fill="#fff" text-anchor="middle" font-family="Arial" font-size="15" letter-spacing="2"><text x="102" y="148">BUY BACK</text><text x="620" y="148">BUILD</text></g></svg>
+<p>I write things down to find out which parts I haven’t understood yet.</p>
+</header>
 <article>
 <a href="./big-tech-buybacks/">
-<small>Part 1</small>
-<h2>Where did Big Tech’s buybacks go? <span aria-hidden="true">↗</span></h2>
-<p>When Meta stopped buying back stock, employees kept receiving shares. How much cash could Meta put towards AI infrastructure, and how much did shareholders give up?</p>
+<div class="meta"><span>Essay · Part 1</span><time datetime="2026-12-18">18 Dec 2026</time></div>
+<h2>Where did Big Tech’s buybacks go?</h2>
+<p>Meta stopped buying back shares but kept giving them to employees. What did that leave for data centres, and what did it cost shareholders?</p>
 </a>
 </article>
 <article>
 <a href="./rates-and-buybacks/">
-<small>Research companion</small>
-<h2>Do buybacks fall as rates rise? <span aria-hidden="true">↗</span></h2>
-<p>Across 80 quarters of US company accounts, the answer depends on how you measure repurchases and which companies you compare.</p>
+<div class="meta"><span>Research note</span><time datetime="2026-12-18">18 Dec 2026</time></div>
+<h2>Do buybacks fall as rates rise?</h2>
+<p>I followed US companies through twenty years of rate changes. The answer looked different depending on whether I measured buybacks against assets, cash flow or market value.</p>
 </a>
 </article>
 </main>
-<footer><time datetime="2026-12-18">18 December 2026</time></footer>
 </body>
 </html>
