@@ -2,6 +2,8 @@
 
 [Economics](https://sandwichdude.github.io/blogs/economics/)
 
+- [Who pays for the GPUs?](https://sandwichdude.github.io/blogs/economics/who-pays-for-the-gpus/)
+- [The H100 loan and the credit market](https://sandwichdude.github.io/blogs/economics/gpu-research-notes/)
 - [Where did Big Tech’s buybacks go?](https://sandwichdude.github.io/blogs/economics/big-tech-buybacks/)
 - [Do buybacks fall as rates rise?](https://sandwichdude.github.io/blogs/economics/rates-and-buybacks/)
 
